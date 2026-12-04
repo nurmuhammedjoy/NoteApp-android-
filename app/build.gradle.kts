@@ -1,16 +1,3 @@
 plugins {
-    id("com.android.application")
-}
-
-android {
-    namespace = "com.example.noteapp"
-    compileSdk = 36
-
-    defaultConfig {
-        applicationId = "com.example.noteapp"
-        minSdk = 23
-        targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
-    }
+    id("com.android.application") version "9.5.3" apply false
 }
