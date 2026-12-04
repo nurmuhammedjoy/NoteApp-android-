@@ -27,7 +27,7 @@ jobs:
           gradle-version: 9.6.0
 
       - name: Build debug APK
-        run: gradle assembleDebug
+        run: gradle -p app :app:assembleDebug
 
       - name: Save APK
         uses: actions/upload-artifact@v4
